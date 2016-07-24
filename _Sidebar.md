@@ -1,4 +1,9 @@
-## Лекции
+# Начало работы
+- [X] [Установка Python 3.5, `pip`, Sublime Text 3 в Windows](help/python.md)
+- [X] [Регистрация на Github, настройка `git` в Windows](help/git.md)
+- [X] [Установка Django](help/django.md)
+
+# Лекции
 - [03.03.2016 - Регулярные выражения в Python](lectures/2016-03-03/)
 - [17.03.2016 - ООП в Python](lectures/2016-03-17/)
 - [22.03.2016 - Исключения и модули](lectures/2016-03-22/)
