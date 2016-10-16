@@ -1,5 +1,6 @@
 ## Начало работы
-- [Установка Python 3.5, `pip`, Sublime Text 3 в Windows](python)
+- [Установка Python 3.5 и `pip`](python)
+- [Установка Sublime Text 3](sublime)
 - [Регистрация на Github, настройка `git` в Windows](git)
 - [Установка Django](django)
 
